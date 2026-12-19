@@ -15,9 +15,10 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
-Itch.io
+Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -30,6 +31,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
